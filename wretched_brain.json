@@ -1,1 +1,1 @@
-{"model": {"type": "minecraft:model", "model": "hyperion:item/wretched_brain"}}
+{"parent": "minecraft:item/generated", "textures": {"layer0": "hyperion:item/wretched_brain"}}
