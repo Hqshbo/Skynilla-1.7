@@ -1,1 +1,1 @@
-{"model": {"type": "minecraft:model", "model": "hyperion:item/aspect_of_the_end"}}
+{"parent": "minecraft:item/handheld", "textures": {"layer0": "hyperion:item/aspect_of_the_end"}}

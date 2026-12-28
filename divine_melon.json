@@ -1,1 +1,1 @@
-{"model": {"type": "minecraft:model", "model": "hyperion:item/divine_melon"}}
+{"parent": "minecraft:item/generated", "textures": {"layer0": "hyperion:item/divine_melon"}}
