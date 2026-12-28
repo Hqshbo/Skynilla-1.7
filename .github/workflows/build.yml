@@ -5,13 +5,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Put upload folders together
-        run: |
-          find . -type d -name 'upload-*' | sort | while read -r folder; do
-            cp -r "$folder"/. .
-          done
-          echo "Project files found:"
-          find . -name fabric.mod.json -o -name build.gradle
+      - name: Unpack the project
+        run: unzip -o "$(ls *project*.zip | head -n 1)" -d project
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -20,7 +15,8 @@ jobs:
         with:
           gradle-version: 9.5.1
       - run: gradle build
+        working-directory: project
       - uses: actions/upload-artifact@v4
         with:
           name: hyperion-jar
-          path: build/libs/*.jar
+          path: project/build/libs/*.jar
