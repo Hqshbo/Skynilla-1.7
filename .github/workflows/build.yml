@@ -5,6 +5,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Put upload folders together
+        run: |
+          find . -type d -name 'upload-*' | sort | while read -r folder; do
+            cp -r "$folder"/. .
+          done
+          echo "Project files found:"
+          find . -name fabric.mod.json -o -name build.gradle
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
