@@ -1,1 +1,16 @@
-{"model": {"type": "minecraft:model", "model": "minecraft:block/emerald_block"}}
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "XXX",
+    "XXX",
+    "XXX"
+  ],
+  "key": {
+    "X": "hyperion:enchanted_emerald"
+  },
+  "result": {
+    "id": "hyperion:enchanted_emerald_block",
+    "count": 1
+  }
+}

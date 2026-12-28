@@ -1,1 +1,18 @@
-{ "model": { "type": "minecraft:model", "model": "hyperion:item/unrefined_wither_blade" } }
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "N",
+    "E",
+    "H"
+  ],
+  "key": {
+    "N": "minecraft:nether_star",
+    "E": "hyperion:enchanted_netherite_block",
+    "H": "hyperion:necrons_handle"
+  },
+  "result": {
+    "id": "hyperion:unrefined_wither_blade",
+    "count": 1
+  }
+}

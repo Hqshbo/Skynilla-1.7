@@ -1,1 +1,12 @@
-{"parent": "minecraft:item/generated", "textures": {"layer0": "hyperion:item/crafting_guide"}}
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:book",
+    "minecraft:crafting_table"
+  ],
+  "result": {
+    "id": "hyperion:crafting_guide",
+    "count": 1
+  }
+}
